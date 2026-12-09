@@ -1,18 +1,19 @@
 {
-  "name": "asn1crypto",
-  "version": "1.0.0",
-  "title": "مكتبة asn1crypto للغة APL",
-  "description": "تحليل ASN.1 والشهادات. كلمات عربية للغة APL تلف حزمة asn1crypto.",
-  "entry": "asn1crypto_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "asn1crypto"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "asn1crypto"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-asn1crypto"
+ "name": "asn1crypto",
+ "version": "1.0.0",
+ "title": "مكتبة asn1crypto للغة APL",
+ "description": "تحليل ASN.1 والشهادات. كلمات عربية للغة APL تلف حزمة asn1crypto.",
+ "entry": "asn1crypto_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "asn1crypto"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "asn1crypto"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-asn1crypto",
+ "package": "asn1crypto"
 }
