@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة asn1crypto للغة APL
 
 تحليل ASN.1 والشهادات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `asn1crypto`.
